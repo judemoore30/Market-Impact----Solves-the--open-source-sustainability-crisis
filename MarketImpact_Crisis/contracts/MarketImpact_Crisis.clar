@@ -93,7 +93,6 @@
     (ok project-id)
   )
 )
-
 ;; Stake tokens to participate in governance
 (define-public (stake-tokens (amount uint))
   (begin
