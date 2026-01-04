@@ -145,7 +145,6 @@
     (ok true)
   )
 )
-
 ;; Create a funding proposal for a project
 (define-public (create-proposal (project-id uint) (amount uint))
   (let
