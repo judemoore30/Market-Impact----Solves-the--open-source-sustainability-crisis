@@ -247,7 +247,6 @@
     (ok true)
   )
 )
-
 ;; Update project impact score (governance function)
 (define-public (update-impact-score (project-id uint) (new-score uint))
   (let
