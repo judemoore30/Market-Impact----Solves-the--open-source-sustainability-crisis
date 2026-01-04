@@ -42,7 +42,6 @@
     rewards-claimed: uint
   }
 )
-
 ;; Track funding proposals
 (define-map proposals
   { proposal-id: uint }
