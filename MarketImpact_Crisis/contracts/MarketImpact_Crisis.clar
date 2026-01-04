@@ -170,7 +170,6 @@
     (ok proposal-id)
   )
 )
-
 ;; Vote on a funding proposal
 (define-public (vote-on-proposal (proposal-id uint) (support bool))
   (let
