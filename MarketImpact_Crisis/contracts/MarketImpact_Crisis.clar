@@ -197,7 +197,6 @@
     (ok true)
   )
 )
-
 ;; Execute approved proposal and distribute funds
 (define-public (execute-proposal (proposal-id uint))
   (let
