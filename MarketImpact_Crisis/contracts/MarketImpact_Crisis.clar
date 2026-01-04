@@ -229,7 +229,6 @@
     (ok true)
   )
 )
-
 ;; Direct donation to a project (bypass governance for urgent support)
 (define-public (donate-to-project (project-id uint) (amount uint))
   (let
